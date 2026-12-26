@@ -1,70 +1,71 @@
-📱 QR Code Maker
+ QR Code Generator
 
-A Python-based QR Code Generator that helps you create QR codes for text, URLs, contact cards, and WiFi networks.
+A Python-based QR Code Generator that creates QR codes for different types of information. It includes QR customization, scanning, history, and bulk generation features.
 
 ✨ Features
 
-- 🔗 Generate QR codes for Links and Text.
-- 👤 Generate Contact Card QR codes.
-- 📶 Generate WiFi QR codes.
-- 💾 Save QR codes as PNG images.
-- 🔄 Interactive menu system.
+- Website URL and Text QR
+- Contact Card QR
+- Wi-Fi QR
+- Email, Phone and SMS QR
+- WhatsApp QR
+- Location QR
+- YouTube, Instagram, Facebook and Telegram QR
+- UPI Payment QR
+- Calendar Event QR
+- PDF and App Download QR
+- Custom QR Colors
+- QR Code Scanner
+- QR Code History
+- Bulk QR Generator
 
 🛠️ Requirements
 
 - Python 3
+- pip
 - qrcode
 - Pillow
 
-📥 Installation
+📥 Installation & Setup
 
-Step 1: Clone Repository
+1. Clone the repository
 
 git clone YOUR_REPOSITORY_URL
 
-Step 2: Open Project Folder
+2. Enter the project folder
 
-cd QR-Code-Maker
+cd QR-Code-Generator
 
-Step 3: Install Required Library
+3. Install required libraries
 
-pip install "qrcode[pil]"
+pip install -r requirements.txt
 
-Step 4: Run the Program
+▶️ Run the Project
 
 python Qr_code.py
 
-📂 Project Structure
+📁 Project Structure
 
-QR-Code-Maker/
+QR-Code-Generator/
 ├── Qr_code.py
-└── README.md
+├── requirements.txt
+├── README.md
+├── .gitignore
+├── generated_qr/
+└── history.json
 
-🚀 How to Use
+🔒 Privacy
 
-1. Run the program.
-2. Select an option from the menu.
-3. Enter the required details.
-4. Enter a file name.
-5. Your QR code will be saved as a PNG image.
+Generated QR images and history are stored locally. Do not upload private QR data or payment information to a public repository.
 
-📚 Python Concepts Used
+⚠️ Disclaimer
 
-- While Loop
-- If, Elif, Else
-- User Input
-- String Formatting
-- File Handling
-- Python Modules
+Always verify the information encoded in a QR code before sharing or scanning it.
 
 👨‍💻 Author
 
 Priyanshu Kumar
 
-📜 License
-
-This project is available for educational and learning purposes.
-
 ---
 
-⭐ If you like this project, give it a star on GitHub!
+⭐ If you find this project useful, consider giving the repository a star!
