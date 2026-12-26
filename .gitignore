@@ -1,0 +1,6 @@
+generated_qr/
+history.json
+__pycache__/
+*.pyc
+.venv/
+venv/
